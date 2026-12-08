@@ -1,0 +1,179 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività svolte nel laboratorio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Elenco delle presenze registrate nel laboratorio Lumo.",
+      "metrics": [
+        {
+          "label": "Registrazioni",
+          "value": "8"
+        },
+        {
+          "label": "Presenti",
+          "value": "6"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/06/2025",
+          "Nubi-01",
+          "09:00",
+          "11:00",
+          "Esperimenti con forme"
+        ],
+        [
+          "12/06/2025",
+          "Vela-02",
+          "09:05",
+          "11:00",
+          "Modelli di carta"
+        ],
+        [
+          "12/06/2025",
+          "Lumo-03",
+          "09:10",
+          "—",
+          "Osservazione dei colori"
+        ],
+        [
+          "13/06/2025",
+          "Nubi-04",
+          "09:00",
+          "11:15",
+          "Esperimenti con forme"
+        ],
+        [
+          "13/06/2025",
+          "Vela-05",
+          "09:08",
+          "11:15",
+          "Costruzioni modulari"
+        ],
+        [
+          "13/06/2025",
+          "Lumo-06",
+          "Assente",
+          "—",
+          "—"
+        ],
+        [
+          "16/06/2025",
+          "Nubi-07",
+          "09:03",
+          "11:05",
+          "Osservazione dei colori"
+        ],
+        [
+          "16/06/2025",
+          "Vela-08",
+          "09:12",
+          "—",
+          "Costruzioni modulari"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Riepilogo delle attività didattiche e dei partecipanti registrati per ciascuna sessione.",
+      "metrics": [
+        {
+          "label": "Sessioni",
+          "value": "6"
+        },
+        {
+          "label": "Attività",
+          "value": "4"
+        },
+        {
+          "label": "Partecipanti registrati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Durata"
+      ],
+      "rows": [
+        [
+          "12/06/2025",
+          "Esperimenti con forme",
+          "Nubi-01, Lumo-03",
+          "2 ore"
+        ],
+        [
+          "12/06/2025",
+          "Modelli di carta",
+          "Vela-02",
+          "2 ore"
+        ],
+        [
+          "13/06/2025",
+          "Esperimenti con forme",
+          "Nubi-04",
+          "2 ore e 15 min"
+        ],
+        [
+          "13/06/2025",
+          "Costruzioni modulari",
+          "Vela-05",
+          "2 ore e 15 min"
+        ],
+        [
+          "13/06/2025",
+          "Osservazione dei colori",
+          "Lumo-03",
+          "2 ore e 15 min"
+        ],
+        [
+          "16/06/2025",
+          "Osservazione dei colori",
+          "Nubi-07",
+          "2 ore"
+        ],
+        [
+          "16/06/2025",
+          "Costruzioni modulari",
+          "Vela-08",
+          "2 ore"
+        ],
+        [
+          "16/06/2025",
+          "Modelli di carta",
+          "Lumo-03",
+          "2 ore"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Durata"
+      ]
+    }
+  ]
+}
